@@ -3695,7 +3695,7 @@ export default function App() {
   };
 
   useEffect(() => {
-    const BASE = "https://mangax.fomusglobal.com";
+    const BASE = "https://mangax.fomus.jp";
     const activeSeries = selectedSeries || readingChapter?.series;
     if (activeSeries) {
       const img = `${BASE}${activeSeries.heroUrl || activeSeries.coverUrl}`;
